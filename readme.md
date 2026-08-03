@@ -114,7 +114,7 @@ Clone the repository and install dependencies for both client and server.
 
 ```bash
 git clone <this-repo-url>
-cd BlinkIt-Clone-Full-Stack-Ecommerce
+cd Kartme-MERN-Ecommerce
 
 # Install frontend dependencies
 cd client
